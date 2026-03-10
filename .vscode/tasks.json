@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Biome: format + safe fix (current file)",
+			"type": "shell",
+			"command": "bun run fmt:fix",
+			"presentation": {
+				"reveal": "never"
+			},
+			"problemMatcher": []
+		}
+	]
+}

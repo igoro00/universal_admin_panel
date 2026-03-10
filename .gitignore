@@ -1,0 +1,13 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+count.txt
+# .env # .env is used as the default dev env file. Production enviroment would use env variables injected directly from secrets
+.nitro
+.tanstack
+.output
+.vinxi
+todos.json
+db_data
